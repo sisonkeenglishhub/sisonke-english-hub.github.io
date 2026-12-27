@@ -1,0 +1,195 @@
+/* All pages */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background-color: #f8cf41;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #123261;
+    padding: 20px;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 12px;
+}
+
+#hambButton {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    background: transparent;
+    color: #000000;
+    font-size: 2rem;
+    cursor: pointer;
+}
+
+#hambButton::before {
+    content: "☰";
+}
+
+#hambButton.open::before {
+    content: "✕";
+}
+
+#nav-menu {
+    display: none;
+    width: 100%;
+}
+
+#nav-menu.active {
+    display: block;
+}
+
+ul {
+    padding: 0;
+    margin: 0;
+}
+
+ul li {
+    list-style-type: none;
+    padding: 2.5px;
+}
+
+a {
+    color: #123261;
+    text-decoration: none;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid #123261;
+    outline-offset: 2px;
+}
+
+/* Shared content cards */
+.intro,
+.content-section {
+    max-width: 820px;
+    margin: 20px auto;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.info-card,
+.method-card {
+    background: rgba(255, 255, 255, 0.72);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+/* Contact */
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin: 16px 0;
+}
+
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 210px;
+    padding: 10px 16px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    color: #123261;
+    font-weight: bold;
+    transition: transform 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.social-btn:hover {
+    transform: scale(1.05);
+    background-color: #123261;
+    color: #ffffff;
+}
+
+.contact-info {
+    font-weight: bold;
+    margin-top: 16px;
+}
+
+/* Join */
+.learning-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.device-image {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+.mobile-img {
+    max-width: 150px;
+}
+
+.join-btn {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 18px;
+    border-radius: 8px;
+    color: #ffffff;
+    font-weight: bold;
+}
+
+.join-btn.google {
+    background-color: #123261;
+}
+
+.join-btn.whatsapp-green {
+    background-color: #1d7a46;
+}
+
+footer {
+    margin-top: 32px;
+}
+
+@media (min-width: 750px) {
+    header,
+    nav ul {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    #hambButton {
+        display: none;
+    }
+
+    #nav-menu,
+    #nav-menu.active {
+        display: block;
+        width: auto;
+    }
+
+    nav ul {
+        justify-content: flex-end;
+        flex-direction: row;
+        gap: 12px;
+    }
+
+    nav a {
+        white-space: nowrap;
+        padding: 6px 8px;
+    }
+}
